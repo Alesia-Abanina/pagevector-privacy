@@ -45,4 +45,4 @@ change takes effect.
 
 ## Contact
 
-Questions: alesia.abanina@gmail.com
+Questions: abanina.ux@gmail.com
